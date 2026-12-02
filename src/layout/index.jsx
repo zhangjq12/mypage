@@ -33,14 +33,22 @@ export const LayoutMain = ({ i18n, setI18n }) => {
   const topRef = useRef(null);
 
   const [targetOffset, setTargetOffset] = useState();
+  const [siderWidth, setSiderWidth] = useState(500);
 
   useEffect(() => {
     setTargetOffset(topRef.current?.clientHeight);
+    window.addEventListener("resize", () => {
+      const clientWidth = document.documentElement.clientWidth;
+      if (clientWidth > 1400) setSiderWidth(500);
+      else if (clientWidth > 1200 && clientWidth <= 1400)
+        setSiderWidth(clientWidth - 900);
+      else setSiderWidth(300);
+    });
   }, []);
 
   return (
     <Layout style={{ minHeight: "100vh" }}>
-      <Sider style={siderStyle} width={500} theme="light">
+      <Sider style={siderStyle} width={siderWidth} theme="light">
         <div
           style={{
             marginTop: 100,
