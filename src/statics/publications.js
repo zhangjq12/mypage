@@ -1,5 +1,18 @@
 export const PUBLICATIONS = [
   {
+    pub: "_IEEE Transactions on Audio, Speech and Language Processing_",
+    title:
+      "Speech Enhancement via Diffusion Models with Triple-Path Representation and Residual-Based Adaptive Fusion",
+    names:
+      "**Jiaqian Zhang**, Yuhua Qian, Xinyan Liang, Zikun Jin, Shen Hu",
+    pubAbbr: "TASLP",
+    links: {
+      pdf: "",
+    },
+    image: "taslp2026jiaqianzhang.png",
+    rating: "TASLP, SCI Q1 Top Tier in Speech Processing, Accepted",
+  },
+  {
     pub: "_AAAI Conference on Artificial Intelligence, 2026_",
     title:
       "Signal Enhancement via Multi-view Dynamic Representation and Alignment-aware Fusion",
@@ -20,9 +33,9 @@ export const PUBLICATIONS = [
       "Zikun Jin, Yuhua Qian, Xinyan Liang, **Jiaqian Zhang**, Haijun Geng",
     pubAbbr: "ICML",
     links: {
-      pdf: "",
+      pdf: "https://openreview.net/forum?id=iIWMjdBZ20",
     },
-    image: "",
+    image: "icml2026zikunjin.png",
     rating: "ICML, CCF A, Accepted",
   },
   {
@@ -33,9 +46,9 @@ export const PUBLICATIONS = [
       "Shen Hu, Yuhua Qian, Xinyan Liang, Zikun Jin, **Jiaqian Zhang**, Jiangfeng Zhang",
     pubAbbr: "IJCAI",
     links: {
-      pdf: "",
+      pdf: "https://ijcai.org/proceedings/2026/486",
     },
-    image: "",
+    image: "ijcai2026shenhu.png",
     rating: "IJCAI, CORE A*, Accepted",
   },
 ];
