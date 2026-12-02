@@ -35,14 +35,19 @@ export const LayoutMain = ({ i18n, setI18n }) => {
   const [targetOffset, setTargetOffset] = useState();
   const [siderWidth, setSiderWidth] = useState(500);
 
+  const emitSiderWidth = () => {
+    const clientWidth = document.documentElement.clientWidth;
+    if (clientWidth > 1400) setSiderWidth(500);
+    else if (clientWidth > 1200 && clientWidth <= 1400)
+      setSiderWidth(clientWidth - 900);
+    else setSiderWidth(300);
+  };
+
   useEffect(() => {
     setTargetOffset(topRef.current?.clientHeight);
+    emitSiderWidth();
     window.addEventListener("resize", () => {
-      const clientWidth = document.documentElement.clientWidth;
-      if (clientWidth > 1400) setSiderWidth(500);
-      else if (clientWidth > 1200 && clientWidth <= 1400)
-        setSiderWidth(clientWidth - 900);
-      else setSiderWidth(300);
+      emitSiderWidth();
     });
   }, []);
 
